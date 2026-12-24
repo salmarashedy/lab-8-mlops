@@ -1,0 +1,107 @@
+--- Article Team (Researcher -> Writer -> Reviewer) ---
+Thread id: 6
+Topic: Photosynthesis
+
+[Supervisor]: next -> Researcher
+
+[Researcher]:
+*   Photosynthesis is a process where autotrophic organisms like plants, algae, and cyanobacteria convert light energy into chemical energy.
+*   Oxygenic photosynthesis releases oxygen as a byproduct, primarily through the splitting of water.
+*   Photosynthetic organisms store converted energy in the form of complex carbohydrates such as sugars, starches, and cellulose.
+*   Light energy is absorbed by pigments like chlorophyll, initiating a series of reactions that produce ATP and NADPH.
+*   The Calvin cycle utilizes ATP and NADPH to convert atmospheric carbon dioxide into carbohydrates like glucose.
+*   Photosynthesis plays a critical role in maintaining Earth’s atmosphere and supplies most biological energy for complex life.
+
+[Supervisor]: next -> Writer
+
+[Writer]:
+**Photosynthesis: Nature’s Energy Maker**
+
+Photosynthesis is how plants, algae, and cyanobacteria create their own food. Using light energy absorbed by chlorophyll, they transform carbon dioxide and water into sugars – like glucose – and oxygen. This process, called the Calvin cycle, uses ATP and NADPH to convert carbon dioxide into carbohydrates. Oxygen is released as a byproduct. Photosynthesis is vital for life on Earth, fueling most biological energy and maintaining our atmosphere.
+
+[Supervisor]: next -> Reviewer
+
+--- Paused before Reviewer ---
+Proceed with review? (yes/no): yes
+
+[Reviewer]:
+Status: REJECTED. The article incorrectly identifies the entire photosynthesis process as "the Calvin cycle" when the Calvin cycle is only the carbon fixation phase (using ATP/NADPH to convert CO₂ into carbohydrates), not the whole process. The light-dependent reactions (which produce ATP/NADPH) precede the Calvin cycle, so the phrasing oversimplifies the process
+
+[Supervisor]: next -> Writer
+
+[Writer]:
+**Photosynthesis: Nature’s Energy Maker**
+
+Photosynthesis is how plants, algae, and cyanobacteria create their own food by converting light energy into chemical energy. Oxygenic photosynthesis releases oxygen as a byproduct, primarily through splitting water to produce ATP and NADPH. The Calvin cycle utilizes ATP and NADPH to convert atmospheric carbon dioxide into carbohydrates like glucose. Photosynthesis plays a critical role in maintaining Earth’s atmosphere and fueling complex life’s biological energy.
+
+[Supervisor]: next -> Reviewer
+
+--- Paused before Reviewer ---
+Proceed with review? (yes/no): yes
+
+[Reviewer]:
+Status: REJECTED. The article incorrectly states that water splitting "produces ATP and NADPH" – water splitting releases oxygen, and ATP/NADPH are generated in the light-dependent reactions *after* oxygen production. Reword to clarify that water splitting produces oxygen, with ATP/NADPH being outcomes of the light reactions
+
+[Supervisor]: next -> Writer
+
+[Writer]:
+**Photosynthesis: Nature’s Energy Maker**
+
+Photosynthesis is how plants, algae, and cyanobacteria convert light energy into chemical energy, a vital process for life. Oxygenic photosynthesis releases oxygen as a byproduct, primarily through the splitting of water molecules. Light energy absorbed by pigments generates ATP and NADPH within the light reactions. The Calvin cycle then utilizes these products to convert carbon dioxide into carbohydrates for energy storage.
+
+[Supervisor]: next -> Reviewer
+
+--- Paused before Reviewer ---
+Proceed with review? (yes/no): yes
+
+[Reviewer]:
+Status: APPROVED. The facts match the notes and the length is ok (65 words).
+
+[Supervisor]: next -> FINISH
+
+--- Task Complete (drafts: 3) ---
+[System]: Approved article saved to 'article.md'
+--- Article Team (Researcher -> Writer -> Reviewer) ---
+Thread id: 21
+Topic: Black holes
+
+[Supervisor]: next -> Researcher
+
+[Researcher]:
+*   A black hole is an extremely compact astronomical body with gravity so strong that nothing, not even light, can escape.
+*   The boundary of no return is called the event horizon, predicted by Albert Einstein’s theory of general relativity.
+*   Black holes are formed when massive stars collapse, or may grow by absorbing matter from their surroundings.
+*   Supermassive black holes, with millions of solar masses, are found at the centers of most galaxies.
+*   Event horizons emit Hawking radiation, though this process is very slow and currently outweighed by mass gain for smaller black holes.
+
+[Supervisor]: next -> Writer
+
+[Writer]:
+Black holes are incredibly dense objects with gravity so powerful that nothing, not even light, can escape. This boundary, known as the event horizon, was predicted by Albert Einstein’s theory of relativity. They form when massive stars collapse or grow by consuming matter. 
+
+Supermassive black holes, containing millions of times the mass of our sun, reside at the centers of most galaxies. Interestingly, event horizons emit Hawking radiation, though this is a very slow process.
+
+[Supervisor]: next -> Reviewer
+
+--- Paused before Reviewer ---
+Proceed with review? (yes/no): no
+[System]: Stopped. Use the same thread id to continue later.
+--- Article Team (Researcher -> Writer -> Reviewer) ---
+Thread id: 21
+[System]: Found saved work about 'Black holes', continuing...
+
+[Saved Draft]:
+Black holes are incredibly dense objects with gravity so powerful that nothing, not even light, can escape. This boundary, known as the event horizon, was predicted by Albert Einstein’s theory of relativity. They form when massive stars collapse or grow by consuming matter. 
+
+Supermassive black holes, containing millions of times the mass of our sun, reside at the centers of most galaxies. Interestingly, event horizons emit Hawking radiation, though this is a very slow process.
+
+--- Paused before Reviewer ---
+Proceed with review? (yes/no): yes
+
+[Reviewer]:
+Status: APPROVED. The facts match the notes and the length is ok (75 words).
+
+[Supervisor]: next -> FINISH
+
+--- Task Complete (drafts: 1) ---
+[System]: Approved article saved to 'article.md'

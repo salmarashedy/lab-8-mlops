@@ -1,0 +1,5 @@
+langchain>=1,<2
+langchain_ollama
+langgraph
+langgraph-checkpoint-sqlite
+requests

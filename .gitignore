@@ -1,0 +1,10 @@
+# python temporary files
+__pycache__/
+*.pyc
+
+# virtual environment
+.venv/
+venv/
+
+# saved memory of the agents
+checkpoints.db*
